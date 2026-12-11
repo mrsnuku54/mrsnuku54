@@ -33,6 +33,6 @@ TypeScript · React · React Router · React Query · Express · Knex + SQLite �
 
 ## 📫 Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/kathleen-nuku-341017455) · [Instagram @kathsketohikoi](https://www.instagram.com/kathsketohikoi/) · Facebook: Kathleen Winiata-Nuku
+[LinkedIn](https://www.linkedin.com/in/kathleen-nuku-341017455) · [Instagram @kathsketohikoi](https://www.instagram.com/kathsketohikoi/) · [Facebook](https://www.facebook.com/kathleen.winiata)
 
 > *Poipoia te kākano kia puāwai* — Nurture the seed and it will blossom.
