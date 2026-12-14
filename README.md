@@ -1,12 +1,16 @@
 # Kia ora, I'm Kathleen Nuku 👋🏽
 
-**Junior Full-Stack Web Developer · Data Kaitiaki** · Hāwera, South Taranaki
+**Full-Stack Web Developer · Data Kaitiaki** · Hāwera, South Taranaki
 
-Ko Taranaki te maunga, ko Aotea te waka. I'm a wahine Māori from Ngāruahine and Ngāti Ruanui, a mama of six and a nan, and co-founder of **Taiapo ĀI Oranga**, a whānau-led organisation in South Taranaki.
+Ko Taranaki te maunga, ko Aotea te waka, ko Inaha te awa, ko Ngāti Manuhiakai te hapū, ko Ngāruahine rāua ko Ngāti Ruanui ōku iwi.
 
-In my mahi I collect whānau voice and registration data and turn it into reports for our hapū and funders. I came to Dev Academy because I want to build those tools myself. I want them to be made for our people and to give back to them.
+I'm a mama of six, a nan, and co-founder of Taiapo ĀI Oranga, a whānau-led organisation in South Taranaki. The ĀI in our name stands for both Artificial and Ancestral Intelligence, and our mahi brings the two together.
 
-I graduated from the Dev Academy Full-Stack Web Development Bootcamp (Koanga 2026) in December 2026, and I still code about four hours a day.
+Through our Ritenga Wānanga, Kāhui and Whānau Voice mahi, I collect and look after whānau data and turn it into reports our hapū and funders can use. I came to Dev Academy so I could build those tools myself and keep our data in our own hands. For me, tino rangatiratanga and mana motuhake apply to data too.
+
+My goal is to work for my people as a kaitiaki of data that holds our pūrākau kōrero for hapū and iwi.
+
+I graduated from Dev Academy (Koanga 2026) in December 2026, and I still code every day: before work, at lunch and after dinner.
 
 ---
 
