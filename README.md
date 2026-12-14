@@ -23,7 +23,7 @@ TypeScript · React · React Router · React Query · Express · Knex + SQLite �
 | [TheBestTeam](https://github.com/mrsnuku54/thebestteam) | Group project: a pair-programming scheduler | I set up the team repo from the full-stack auth boilerplate and built the Home page. |
 | [Taiapo ĀI Oranga website](https://github.com/mrsnuku54/my-collection) | My organisation's services site | I designed and built it in HTML, CSS and JS, deployed it on GitHub Pages, and refactored it for accessibility and image performance. |
 | [Todo Full Stack](https://github.com/mrsnuku54/todo-full-stack) | Bootcamp challenge: a full-stack to-do app | I built it front to back with React, Express and a SQLite database, including an accessible form that I checked with WAVE and keyboard-only testing. |
-| [Ritenga Registrations API](https://github.com/mrsnuku54/ritenga-registration) | Personal project | An Express API to track registrations for our Ritenga Wānanga, based on the real fields we collect from whānau. |
+| [Ritenga Registrations API](https://github.com/mrsnuku54/NEW-NAME) | Personal project | An Express API to track registrations for our Ritenga Wānanga, based on the real fields we collect from whānau. |
 
 ## 🌱 What I'm working on now
 
